@@ -1,0 +1,11 @@
+numpy
+librosa
+soundfile
+webrtcvad
+resemblyzer
+scikit-learn
+sentence-transformers
+groq
+requests
+IPython
+langgraph
